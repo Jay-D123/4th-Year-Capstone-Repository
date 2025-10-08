@@ -1,0 +1,10 @@
+# Ignore Visual Studio cache
+.vs/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database and environment files (if any)
+db.sqlite3
+*.env
